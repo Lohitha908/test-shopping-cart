@@ -10,6 +10,7 @@ function calculateTax(total, taxRate) {
     return total * (1 + taxRate / 100);
 }
 
+//Test commits
 module.exports = {
     calculateTotal,
     applyDiscount,
